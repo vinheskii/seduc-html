@@ -1,2 +1,2 @@
 # seduc-html
-# HTML5
+# HTML 5 e JavaScript
